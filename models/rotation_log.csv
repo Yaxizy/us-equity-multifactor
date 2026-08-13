@@ -1,0 +1,6 @@
+year,alive,dropped
+2021,"reversal_1m,volatility_60d,trend_ma_120,illiquidity_60d",momentum_12_1
+2022,"reversal_1m,volatility_60d,trend_ma_120","momentum_12_1,illiquidity_60d"
+2023,"volatility_60d,illiquidity_60d","momentum_12_1,reversal_1m,trend_ma_120"
+2024,"momentum_12_1,volatility_60d,illiquidity_60d","reversal_1m,trend_ma_120"
+2025,"momentum_12_1,reversal_1m,trend_ma_120,illiquidity_60d",volatility_60d

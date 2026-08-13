@@ -1,0 +1,9 @@
+pandas
+numpy
+scipy
+scikit-learn
+lightgbm
+akshare
+requests
+lxml
+matplotlib
